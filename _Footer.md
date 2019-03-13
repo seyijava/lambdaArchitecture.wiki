@@ -1,0 +1,1 @@
+Lambda Architecture with Kafka, Spark and Cassandra in BigData Ecosystem
