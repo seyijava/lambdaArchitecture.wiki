@@ -21,11 +21,12 @@ A large financial Institutions wants to monitor its customers creditcard transac
 
 The following business requirements of the proposed solution are as follows:
 
-Roll-up of transactions per merchant in minute,hour.
-Roll-up of transactions per creditcard scheme in hours.
-Roll-up of transactions per country in hours.
-Roll-up report of transactions by card and year.
-Roll-up transactions per merchant in week, month, year.
-Roll-up transactions per country in week, month, year.
-Roll-up transactions per card type in minute, hour, week, month.
+* Roll-up of transactions per merchant in minute,hour.
+* Roll-up of transactions per creditcard scheme in hours.
+* Roll-up of transactions per country in hours.
+* Roll-up report of transactions by card and year.
+* Roll-up transactions per merchant in week, month, year.
+* Roll-up transactions per country in week, month, year.
+* Roll-up transactions per card type in minute, hour, week, month.
+
 Performance SLA: The bank wants an assurance that the work load can handle 1,000 transactions a second with stable latencies. The bank currently handles accounts for over 15,000 merchants and hopes to grow to 500,000 in a year across the globe
