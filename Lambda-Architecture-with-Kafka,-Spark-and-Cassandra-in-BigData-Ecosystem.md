@@ -30,3 +30,7 @@ The following business requirements of the proposed solution are as follows:
 * Roll-up transactions per card type in minute, hour, week, month.
 
 Performance SLA: The bank wants an assurance that the work load can handle 1,000 transactions a second with stable latencies. The bank currently handles accounts for over 15,000 merchants and hopes to grow to 500,000 in a year across the globe
+
+**Solution Overview**
+
+![](https://media.licdn.com/dms/image/C5612AQFbEmyAb8hFCg/article-inline_image-shrink_1500_2232/0?e=1558569600&v=beta&t=HhK43r60bCFmmcwJoq4LfnGRgsxpqW6J5r_E1Zsj0rE)
