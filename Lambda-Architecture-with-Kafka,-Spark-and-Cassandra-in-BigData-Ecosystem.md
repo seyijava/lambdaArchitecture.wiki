@@ -34,3 +34,13 @@ Performance SLA: The bank wants an assurance that the work load can handle 1,000
 **Solution Overview**
 
 ![](https://media.licdn.com/dms/image/C5612AQFbEmyAb8hFCg/article-inline_image-shrink_1500_2232/0?e=1558569600&v=beta&t=HhK43r60bCFmmcwJoq4LfnGRgsxpqW6J5r_E1Zsj0rE)
+
+Technology Stack Used
+
+* Apache Spark Streaming and SQL  (data Processing)
+* Apache Flume (data ingestion layer to data lake)
+* Cassandra (analytic Data Storage)
+* Hadoop HDFS (data lake storage)
+* Parquet (data compression) 
+* Kafka Message Broker  (data Ingest)
+* Go and Scala language.
