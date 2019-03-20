@@ -44,3 +44,7 @@ Technology Stack Used
 * Parquet (data compression) 
 * Kafka Message Broker  (data Ingest)
 * Go and Scala language.
+
+Lamdba Architecure is divided into several layers name. The Lambda Architecture specifies a data store that is immutable. An immutable data store essentially eliminates the update and delete aspects of CRUD, allowing only the creation and reading of data records
+
+Ingest Layer: In our ingest layer we use Apache Flume a distributed, reliable, and available system for efficiently collecting, aggregating and moving large amounts of log data from many different sources to a centralized data store. We collecting the all incoming data store in kafka and move into HDFS store as  master and raw data. We will process our batch layer from this historical day. We can perform data analysis for more than 10 years of transaction that is what Hadoop is for built. Below is flume job configuration.
