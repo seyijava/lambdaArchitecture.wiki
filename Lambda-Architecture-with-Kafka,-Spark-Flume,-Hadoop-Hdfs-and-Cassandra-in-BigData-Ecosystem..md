@@ -1,4 +1,9 @@
-### ****Lambda Architecture with Kafka, Spark and Cassandra in BigData Ecosystem.****
+### ****Lambda Architecture with Kafka, Spark Flume, Hadoop Hdfs and Cassandra in BigData Ecosystem.****
+
+
+![](https://media.licdn.com/dms/image/C5612AQFbEmyAb8hFCg/article-inline_image-shrink_1500_2232/0?e=1558569600&v=beta&t=HhK43r60bCFmmcwJoq4LfnGRgsxpqW6J5r_E1Zsj0rE)
+
+
 With the growing need of processing huge data it is eminent that computing at this scale with a real time component, isn’t a piece of cake using simple client-server architecture. The need was to come up with an architecture to handle the massive quantities of data by taking advantage of both batch and stream processing across clusters, with a fault tolerance and delegation in mind. It also required selecting the right set of tools that can handle and cater to such massive data processing. Though, there are several right tools that fits into the Lambda architecture, the most famous combination that exists as of today is Kafka for data ingestion, Apache Spark + Streaming for processing data and Cassandra (NoSQL database) as a persistence layer.
 
 In this article we will be exploring a simple use-case that utilizes all of these technologies and provide a good foundation of end-to-end integration, to get you started with the Lambda Architecture. This architecture can be applied to any domain from FinTech, Health Care, IOT, Banking, Retails, Marketing , Customer Segmentation, Manufacturing, Government etc.
